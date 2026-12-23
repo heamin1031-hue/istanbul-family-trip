@@ -3,6 +3,8 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="robots" content="noindex, nofollow, noarchive">
+  <meta name="googlebot" content="noindex, nofollow">
   <meta name="description" content="2026.12.29–2027.1.2 이스탄불 가족여행(성인 3인, 4박 5일) 일정·항공편·클룩 픽업·숙소·준비물 종합 가이드">
   <title>이스탄불 가족여행 · 2026.12.29 – 2027.1.2</title>
   <style>
@@ -99,7 +101,7 @@
     header p {
       margin: 0;
       font-size: 14px;
-      opacity: 0.9;
+      opacity: 0.92;
     }
 
     main {
@@ -157,7 +159,7 @@
 
     .card-title {
       margin: 0 0 10px;
-      font-size: 16.5px;
+      font-size: 16px;
       font-weight: 800;
       display: flex;
       align-items: center;
@@ -179,7 +181,7 @@
 
     .section-head span {
       color: var(--accent);
-      font-size: 14px;
+      font-size: 13.5px;
       font-weight: 700;
     }
 
@@ -187,7 +189,7 @@
       display: inline-block;
       padding: 2px 9px;
       border-radius: 999px;
-      font-size: 12px;
+      font-size: 11.5px;
       font-weight: 700;
       background: var(--accent-soft);
       color: var(--accent);
@@ -283,8 +285,16 @@
       box-shadow: none;
     }
 
+    .tl li.confirmed {
+      border-left: 4px solid var(--ok);
+    }
+
+    .tl li.pending {
+      border-left: 4px solid #c9862d;
+    }
+
     .tl time {
-      width: 82px;
+      width: 84px;
       flex: none;
       color: var(--accent);
       font-weight: 800;
@@ -297,9 +307,23 @@
     .tl-body b { font-size: 15px; display: block; margin-bottom: 2px; }
     .tl-body p { margin: 2px 0 0; color: var(--muted); font-size: 13.5px; }
 
+    .inline-tag {
+      display: inline-block;
+      margin-left: 4px;
+      padding: 1px 7px;
+      border-radius: 999px;
+      font-size: 11px;
+      font-weight: 700;
+      vertical-align: middle;
+    }
+    .inline-tag.ok { background: var(--ok-bg); color: var(--ok); }
+    .inline-tag.warn { background: var(--warn-bg); color: var(--warn); }
+    .inline-tag.info { background: var(--info-bg); color: var(--info); }
+
     .map-link {
       display: inline-block;
       margin-top: 6px;
+      margin-right: 12px;
       color: var(--accent);
       font-size: 12.5px;
       font-weight: 700;
@@ -332,9 +356,7 @@
       gap: 10px;
     }
 
-    .airport {
-      flex: 1;
-    }
+    .airport { flex: 1; }
     .airport.end { text-align: right; }
     .airport strong {
       display: block;
@@ -357,7 +379,6 @@
       height: 1px;
       background: #cbbdae;
       margin: 4px 0;
-      position: relative;
     }
     .flight-mid small {
       display: block;
@@ -397,59 +418,28 @@
       padding-top: 12px;
     }
 
-    .hotel-opt {
-      border: 1.5px solid var(--line);
-      border-radius: 14px;
-      padding: 13px;
-      margin-bottom: 10px;
-      cursor: pointer;
-      transition: border-color 0.15s, background 0.15s;
-      background: var(--surface);
-      display: block;
-      width: 100%;
-      text-align: left;
-      color: var(--text);
-    }
-    .hotel-opt:hover { border-color: #bfa597; }
-    .hotel-opt.selected {
-      border-color: var(--accent);
-      background: #fdf6f4;
-    }
-    .hotel-opt-top {
-      display: flex;
-      justify-content: space-between;
-      align-items: flex-start;
+    .status-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
       gap: 8px;
-      margin-bottom: 4px;
+      margin-bottom: 12px;
     }
-    .hotel-opt-name {
-      font-size: 15px;
-      font-weight: 800;
+    .status-card {
+      background: var(--surface);
+      border: 1px solid var(--line);
+      border-radius: 12px;
+      padding: 10px 12px;
+      box-shadow: var(--shadow);
     }
-    .hotel-opt-price {
-      text-align: right;
-      flex: none;
-      font-variant-numeric: tabular-nums;
-    }
-    .hotel-opt-price strong {
+    .status-card small {
       display: block;
-      color: var(--accent);
-      font-size: 15px;
-    }
-    .hotel-opt-price small {
-      color: var(--muted);
-      font-size: 12px;
-    }
-    .hotel-opt-desc {
-      margin: 4px 0 0;
-      font-size: 13px;
+      font-size: 11.5px;
       color: var(--muted);
     }
-    .hotel-tags {
-      display: flex;
-      gap: 5px;
-      flex-wrap: wrap;
-      margin-top: 7px;
+    .status-card strong {
+      display: block;
+      font-size: 13.5px;
+      margin-top: 2px;
     }
 
     .toggle-row {
@@ -479,9 +469,28 @@
       flex: none;
     }
 
-    .progress-wrap {
-      margin-bottom: 12px;
+    .seg {
+      display: inline-flex;
+      border: 1px solid var(--line);
+      border-radius: 10px;
+      overflow: hidden;
+      flex: none;
     }
+    .seg button {
+      background: var(--surface);
+      color: var(--text);
+      padding: 6px 10px;
+      font-size: 12.5px;
+      font-weight: 700;
+      border-right: 1px solid var(--line);
+    }
+    .seg button:last-child { border-right: 0; }
+    .seg button.on {
+      background: var(--accent);
+      color: #fff;
+    }
+
+    .progress-wrap { margin-bottom: 12px; }
     .progress-meta {
       display: flex;
       justify-content: space-between;
@@ -661,8 +670,9 @@
 
     @media (max-width: 420px) {
       .phrase-grid { grid-template-columns: 1fr; }
+      .status-grid { grid-template-columns: 1fr; }
       .quick-item strong { font-size: 12.5px; }
-      .tl time { width: 74px; font-size: 12.5px; }
+      .tl time { width: 76px; font-size: 12.5px; }
     }
   </style>
 </head>
@@ -671,10 +681,10 @@
     <div class="header-inner">
       <div class="eyebrow">
         <span>2026.12.29(화) – 2027.1.2(토) · 4박 5일 · 3인</span>
-        <span class="dday" id="ddayBadge">D-7</span>
+        <span class="dday" id="ddayBadge">D-6</span>
       </div>
       <h1>이스탄불 가족여행</h1>
-      <p>휴식 · 맛집 · 필수 명소 · 투어 제외 자유여행 (로그인 없이 공유용)</p>
+      <p>유럽 핵심 명소 · 맛집 · 무리 없는 동선 (유람선·갈라 디너 제외)</p>
     </div>
   </header>
 
@@ -687,12 +697,23 @@
           <strong>12/29 14:00</strong>
         </div>
         <div class="quick-item">
-          <small>숙소 도착 예상</small>
-          <strong>20:30~21:00</strong>
+          <small>귀국 픽업</small>
+          <strong>1/2 10:45</strong>
         </div>
         <div class="quick-item">
           <small>귀국편 VF19</small>
           <strong>1/2 15:15</strong>
+        </div>
+      </div>
+
+      <div class="status-grid">
+        <div class="status-card">
+          <small>항공 · 숙소 · 픽업</small>
+          <strong>✅ 모두 확정 완료</strong>
+        </div>
+        <div class="status-card">
+          <small>식당 · 하맘</small>
+          <strong>데랄리예 확정 · 하맘 대기 중</strong>
         </div>
       </div>
 
@@ -706,41 +727,42 @@
 
       <!-- Day 1 -->
       <section class="day on" data-i="0">
-        <h2 class="section-head">12/29 (화) <span>도착 · 픽업 · 휴식</span></h2>
+        <h2 class="section-head">12/29 (화) <span>도착 · 체크인 · 휴식</span></h2>
         <ul class="tl">
-          <li>
+          <li class="confirmed">
             <time>14:00</time>
             <div class="tl-body">
-              <b>빈(VIE) 출발 · AJet VF18</b>
-              <p>직항 2시간 25분 소요 · 기내 수하물/위탁 수하물 규정 출발 전 재확인</p>
+              <b>빈(VIE) 출발 · AJet VF18 <span class="inline-tag ok">확정</span></b>
+              <p>직항 2시간 25분 · 기내 수하물 8kg 포함</p>
             </div>
           </li>
           <li>
             <time>18:25</time>
             <div class="tl-body">
               <b>이스탄불 사비하 괵첸(SAW) 도착</b>
-              <p>입국심사·수하물 수취 약 30~60분 예상 (18:55~19:25 출구 이동)</p>
+              <p>입국심사·이동 약 30~60분 예상 (18:55~19:25 출구 이동)</p>
             </div>
           </li>
-          <li>
+          <li class="confirmed">
             <time>19:10~19:25</time>
             <div class="tl-body">
-              <b>클룩(Klook) 사설 픽업 탑승</b>
-              <p>항공편명 <strong>VF18</strong> 추적 · 무료 대기 60분 · 통행료 포함 여부 확인</p>
+              <b>클룩(Klook) 사설 픽업 탑승 <span class="inline-tag ok">확정</span></b>
+              <p>착륙 시간(<strong>VF18</strong>) 기준 픽업 · 사설 고정가 차량</p>
             </div>
           </li>
-          <li>
+          <li class="confirmed">
             <time>20:30~21:00</time>
             <div class="tl-body">
-              <b>술탄아흐멧 숙소 도착·체크인</b>
-              <p>빠르면 20:15, 평일 퇴근 정체·지연 시 21:00~21:30. (Cankurtaran 일부 골목 차량 제한 시 가장 가까운 하차 지점 이용)</p>
+              <b>에레신 술탄아흐멧 체크인 <span class="inline-tag ok">확정</span></b>
+              <p>빠르면 20:15, 퇴근 정체 시 21:00~21:30. (골목 차량 제한 시 가장 가까운 하차 지점 이용)</p>
+              <a class="map-link" target="_blank" rel="noopener" href="https://maps.google.com/?q=Eresin+Hotels+Sultanahmet+Istanbul">숙소 지도 →</a>
             </div>
           </li>
           <li class="rest">
             <time>21:00~</time>
             <div class="tl-body">
-              <b>가벼운 저녁 &amp; 휴식</b>
-              <p>숙소 근처 식당에서 간단히 식사 후 바로 휴식 (부모님 컨디션 최우선)</p>
+              <b>가벼운 저녁 &amp; 술탄아흐멧 외관 산책 (선택)</b>
+              <p>근처 식당에서 간단히 식사 후 휴식 · 컨디션 좋으면 블루모스크·아야 소피아 야경만 20분 산책 (※ 톱카프 화요일 휴관)</p>
             </div>
           </li>
         </ul>
@@ -748,44 +770,44 @@
 
       <!-- Day 2 -->
       <section class="day" data-i="1">
-        <h2 class="section-head">12/30 (수) <span>톱카프 궁전 · 유람선 · 하맘</span></h2>
+        <h2 class="section-head">12/30 (수) <span>톱카프 궁전 · 그랜드 바자르</span></h2>
         <ul class="tl">
           <li>
-            <time>09:30</time>
+            <time>07:45~08:30</time>
             <div class="tl-body">
-              <b>톱카프 궁전 (Topkapı Palace)</b>
-              <p>수요일 정상 개관 (화요일·1/1 휴관) · 입장료 약 2,750 TL · 천천히 관람</p>
-              <a class="map-link" target="_blank" rel="noopener" href="https://maps.google.com/?q=Topkapi+Palace+Istanbul">구글 지도 보기 →</a>
+              <b>아침 · 호텔 근처 베이커리/카페</b>
+              <p>오픈런 동선상 시장 대신 숙소 근처에서 차이(홍차)+시미트/뵈렉으로 가볍게</p>
             </div>
           </li>
           <li>
-            <time>12:30</time>
+            <time>08:45~12:30</time>
             <div class="tl-body">
-              <b>점심 · Deraliye Restaurant</b>
-              <p>미슐랭 가이드 등재, 오스만 전통 궁정 요리 · <strong>사전 예약 필수</strong></p>
-              <a class="map-link" target="_blank" rel="noopener" href="https://maps.google.com/?q=Deraliye+Restaurant+Istanbul">구글 지도 보기 →</a>
+              <b>톱카프 궁전 오픈런 <span class="inline-tag info">현장 구매</span></b>
+              <p>통합권(본궁+하렘+아야 이레네) <strong>2,750 TL</strong> 현장 매표소(카드 OK) · 09:00 입장 시 대기 짧음 (화·1/1 휴관)</p>
+              <a class="map-link" target="_blank" rel="noopener" href="https://maps.google.com/?q=Topkapi+Palace+Istanbul">톱카프 지도 →</a>
+            </div>
+          </li>
+          <li class="confirmed">
+            <time>13:00</time>
+            <div class="tl-body">
+              <b>점심 · 데랄리예(Deraliye) 본점 <span class="inline-tag ok">예약 완료</span></b>
+              <p>오스만 전통 궁정 요리 (테라스 아닌 <strong>본점</strong> 방문 확인!)</p>
+              <a class="map-link" target="_blank" rel="noopener" href="https://maps.google.com/?q=Deraliye+Restaurant+Istanbul">데랄리예 지도 →</a>
+            </div>
+          </li>
+          <li>
+            <time>14:30~16:30</time>
+            <div class="tl-body">
+              <b>그랜드 바자르 (실내 시장)</b>
+              <p>월~토 운영 (1/1 휴무·12/31 단축 대비 오늘 방문!) · 천장이 덮인 실내라 겨울에도 따뜻해요</p>
+              <a class="map-link" target="_blank" rel="noopener" href="https://maps.google.com/?q=Grand+Bazaar+Istanbul">그랜드 바자르 지도 →</a>
             </div>
           </li>
           <li class="rest">
-            <time>14:30</time>
+            <time>17:00~</time>
             <div class="tl-body">
-              <b>카페 타임 · 휴식</b>
-              <p>유람선 탑승 전 숙소 또는 카페에서 따뜻하게 체력 충전</p>
-            </div>
-          </li>
-          <li>
-            <time>15:30~16:30</time>
-            <div class="tl-body">
-              <b>보스포루스 유람선</b>
-              <p>겨울 <strong>일몰 17:44</strong> 기준 노을·야경 황금 시간대! 바닷바람 강하니 목도리·장갑 필수</p>
-              <a class="map-link" target="_blank" rel="noopener" href="https://maps.google.com/?q=Eminonu+Pier+Istanbul">에미뇌뉘 선착장 지도 →</a>
-            </div>
-          </li>
-          <li>
-            <time>18:30</time>
-            <div class="tl-body">
-              <b>전통 하맘(터키식 목욕) 체험</b>
-              <p>피로 회복 코스 · 사전 예약 추천 · 부모님은 무리 없는 미온 코스 선택</p>
+              <b>카페 휴식 &amp; 호텔 근처 이른 저녁</b>
+              <p>내일 돌마바흐체 오전을 위해 무리하지 않고 일찍 휴식</p>
             </div>
           </li>
         </ul>
@@ -793,44 +815,50 @@
 
       <!-- Day 3 -->
       <section class="day" data-i="2">
-        <h2 class="section-head">12/31 (목) <span>돌마바흐체 · 바자르 · NYE</span></h2>
+        <h2 class="section-head">12/31 (목) <span>돌마바흐체 · 탁심 · 이스티클랄</span></h2>
+        <div class="alert info">
+          <strong>체력 아끼는 핵심 동선! (오르막 ZERO)</strong><br>
+          돌마바흐체 → 카바타쉬 평지 도보 10분 → <strong>F1 푸니쿨라 3분</strong>으로 탁심 광장에 바로 올라간 뒤, <strong>이스티클랄 거리는 내리막</strong>으로 천천히 내려오면 부모님 무릎 부담이 훨씬 적습니다. (연말 인파·통제 전 <strong>16:00 이전 철수</strong>!)
+        </div>
         <ul class="tl">
           <li>
-            <time>09:00</time>
+            <time>07:45~08:30</time>
             <div class="tl-body">
-              <b>돌마바흐체 궁전 (Dolmabahçe Palace)</b>
-              <p>입장료 약 2,000 TL (월요일·1/1 휴관) · <strong>신분증 지참 시 한국어 오디오 가이드 무료</strong></p>
-              <a class="map-link" target="_blank" rel="noopener" href="https://maps.google.com/?q=Dolmabahce+Palace+Istanbul">구글 지도 보기 →</a>
+              <b>아침 · 호텔 근처 베이커리/카페</b>
+              <p>간단히 먹고 T1 트램으로 카바타쉬(Kabataş) 이동</p>
             </div>
           </li>
           <li>
-            <time>12:30</time>
+            <time>09:00~11:30</time>
             <div class="tl-body">
-              <b>점심 · Hamdi Restaurant (에미뇌뉘)</b>
-              <p>전망 좋은 정통 케밥 맛집 · 창가석 사전 예약 추천</p>
-              <a class="map-link" target="_blank" rel="noopener" href="https://maps.google.com/?q=Hamdi+Restaurant+Eminonu+Istanbul">구글 지도 보기 →</a>
+              <b>돌마바흐체 궁전 <span class="inline-tag info">현장 구매</span></b>
+              <p><strong>1/1 신정 휴관이라 오늘이 유일!</strong> 통합권 현장 <strong>2,000 TL</strong> (공식 온라인은 환불 불가) · 실내·평지라 편안 · <strong>신분증 지참 시 한국어 오디오 가이드 무료</strong> · 2026년부터 플래시 없이 실내 폰 사진 가능</p>
+              <a class="map-link" target="_blank" rel="noopener" href="https://maps.google.com/?q=Dolmabahce+Palace+Istanbul">돌마바흐체 지도 →</a>
             </div>
           </li>
           <li>
-            <time>14:30</time>
+            <time>11:45~13:30</time>
             <div class="tl-body">
-              <b>이집션 바자르 (스파이스 바자르)</b>
-              <p>로쿰·차·향신료 기념품 쇼핑 (통상 19:00~19:30 마감)</p>
-              <a class="map-link" target="_blank" rel="noopener" href="https://maps.google.com/?q=Spice+Bazaar+Istanbul">구글 지도 보기 →</a>
+              <b>탁심 광장 &amp; 점심 (신시가지)</b>
+              <p>F1 푸니쿨라로 편하게 이동 후 인증샷 + 근처 케밥 맛집 추천: <strong>쥐베이르 오자크바시</strong> 또는 <strong>우무트 오자크바시</strong></p>
+              <a class="map-link" target="_blank" rel="noopener" href="https://maps.google.com/?q=Taksim+Square+Istanbul">탁심 지도 →</a>
+              <a class="map-link" target="_blank" rel="noopener" href="https://maps.google.com/?q=Zubeyir+Ocakbasi+Taksim">쥐베이르 지도 →</a>
+            </div>
+          </li>
+          <li>
+            <time>13:30~15:30</time>
+            <div class="tl-body">
+              <b>이스티클랄 거리 내리막 산책 · 카페 · 갈라타 탑(선택)</b>
+              <p>구경하며 천천히 내려오기 + 베이올루 카페 휴식 · 체력 남으면 <strong>갈라타 탑(€30)</strong>, 힘들면 내일 <strong>1/1 오후</strong>로 이동 (연중무휴!)</p>
+              <a class="map-link" target="_blank" rel="noopener" href="https://maps.google.com/?q=Istiklal+Avenue+Istanbul">이스티클랄 지도 →</a>
+              <a class="map-link" target="_blank" rel="noopener" href="https://maps.google.com/?q=Galata+Tower+Istanbul">갈라타 탑 지도 →</a>
             </div>
           </li>
           <li class="rest">
-            <time>16:00</time>
+            <time>16:00~</time>
             <div class="tl-body">
-              <b>숙소 복귀 · 오후 휴식</b>
-              <p>연말(NYE) 밤 혼잡 전 충분한 낮잠과 휴식</p>
-            </div>
-          </li>
-          <li>
-            <time>19:00~21:30</time>
-            <div class="tl-body">
-              <b>연말(NYE) 가족 디너</b>
-              <p>갈라 가격 상승 및 밤 도로 통제 주의 · <strong>사전 예약 &amp; 도보/트램 이동 가능한 곳</strong> 권장</p>
+              <b>구시가지 복귀 &amp; 조용한 이른 저녁 (18:00)</b>
+              <p>비싼 연말 갈라 디너·자정 인파 대신, <strong>뷰 좋은 일반 루프탑 식당</strong>이나 숙소 근처에서 편안한 저녁 후 휴식 (※ 유람선 제외)</p>
             </div>
           </li>
         </ul>
@@ -838,40 +866,59 @@
 
       <!-- Day 4 -->
       <section class="day" data-i="3">
-        <h2 class="section-head">1/1 (금) <span>블루모스크 · 아야 소피아</span></h2>
+        <h2 class="section-head">1/1 (금) <span>모스크 · 케밥 · 예레바탄 · 하맘</span></h2>
         <div class="alert warn">
           <strong>⚠ 금요 대예배 시간 주의!</strong><br>
-          1/1(금) 금요 예배(<strong>13:11~13:12</strong>)로 인해 <strong>블루모스크·아야 소피아는 12:30~14:30 관광객 입장이 중단</strong>됩니다. 11:00 대신 오전(09:00~10:30) 또는 오후(14:30 이후)로 방문하세요.
+          1/1(금) 금요예배로 인해 <strong>블루모스크·아야 소피아는 12:00~14:30 관광객 입장이 중단</strong>됩니다. <strong>오전(09:30~11:45)</strong>에 먼저 보고 점심으로 넘어가면 완벽해요!
         </div>
         <ul class="tl">
           <li>
-            <time>09:00~10:30</time>
+            <time>08:30</time>
             <div class="tl-body">
-              <b>블루모스크 · 아야 소피아 (오전 권장)</b>
-              <p>아야 소피아 상층부 약 €25 · 여성 스카프 &amp; 긴 하의 필수 (신정 인파 전 한산함)</p>
-              <a class="map-link" target="_blank" rel="noopener" href="https://maps.google.com/?q=Hagia+Sophia+Istanbul">아야 소피아 지도 →</a>
+              <b>아침 · 신정 간편 조식</b>
+              <p>1/1 아침은 작은 카페가 늦게 열 수 있어요 · 전날 밤 베이커리 빵·요거트 준비 또는 오픈 카페 이용</p>
             </div>
           </li>
           <li>
-            <time>11:00~14:00</time>
+            <time>09:30~11:45</time>
             <div class="tl-body">
-              <b>예레바탄 지하저수지 &amp; 점심</b>
-              <p>예배 제한 시간을 실내 관람과 점심으로 활용 · 입장료 약 2,250 TL (체력 맞춰 선택)</p>
+              <b>아야 소피아 &amp; 블루모스크 <span class="inline-tag info">현장 구매</span></b>
+              <p>아야 소피아 2층 갤러리 <strong>€25</strong> (아흐메트 3세 샘 앞 매표소) · 블루모스크 <strong>무료</strong> · 긴 하의·여성 스카프 필수</p>
+              <a class="map-link" target="_blank" rel="noopener" href="https://maps.google.com/?q=Hagia+Sophia+Istanbul">아야 소피아 지도 →</a>
+              <a class="map-link" target="_blank" rel="noopener" href="https://maps.google.com/?q=Blue+Mosque+Istanbul">블루모스크 지도 →</a>
+            </div>
+          </li>
+          <li>
+            <time>12:00~13:30</time>
+            <div class="tl-body">
+              <b>점심 · 셰흐자데 자으 케밥 (강추!) &amp; 스파이스 바자르</b>
+              <p>시르케지·에레신 근처 가성비·맛 만족도 높은 가로 회전 양고기 케밥! (에미뇌뉘 뷰가 더 끌리면 <strong>함디</strong> — 호불호·봉사료 10% 참고). 스파이스 바자르는 1/1 휴무 가게가 많으니 열려 있으면 가볍게만</p>
+              <a class="map-link" target="_blank" rel="noopener" href="https://maps.google.com/?q=Sehzade+Cag+Kebap+Istanbul">셰흐자데 지도 →</a>
+              <a class="map-link" target="_blank" rel="noopener" href="https://maps.google.com/?q=Hamdi+Restaurant+Eminonu+Istanbul">함디 지도 →</a>
+            </div>
+          </li>
+          <li>
+            <time>13:30~15:00</time>
+            <div class="tl-body">
+              <b>예레바탄 사라이(지하수조) 또는 갈라타 탑 (선택)</b>
+              <p>예레바탄 현장 <strong>2,250 TL</strong> (실내·평지 30~45분, 카드 OK) · 전날 갈라타 탑을 못 갔다면 이 시간에 이동 (※ 18:15~19:00 교대 휴식 주의)</p>
               <a class="map-link" target="_blank" rel="noopener" href="https://maps.google.com/?q=Basilica+Cistern+Istanbul">예레바탄 지도 →</a>
             </div>
           </li>
-          <li class="rest">
-            <time>14:30~</time>
+          <li class="pending">
+            <time>15:30~17:00</time>
             <div class="tl-body">
-              <b>카페 휴식 또는 모스크 오후 관람</b>
-              <p>오전 방문을 놓쳤다면 예배 종료(14:30) 후 입장 · 체력 안배하며 마무리 산책</p>
+              <b>전통 하맘 체험 (희망자만) <span class="inline-tag warn">답변 대기 중</span></b>
+              <p>후보: <strong>쳄베를리타쉬 하맘</strong>(남녀 분리 동시, €72~92) · 플랜 B: 자갈로을루(€95~). 대중탕이 아니라 <strong>온돌 대리석+새 흐르는 물 샤워</strong> 방식! (수영복 지참 가능 · 엄마는 호텔 휴식 선택 가능)</p>
+              <a class="map-link" target="_blank" rel="noopener" href="https://www.cemberlitashamami.com/ko/">쳄베를리타쉬 공식 →</a>
+              <a class="map-link" target="_blank" rel="noopener" href="https://cagalogluhamami.com.tr/en/reservation">자갈로을루 예약 폼 →</a>
             </div>
           </li>
-          <li>
+          <li class="rest">
             <time>저녁</time>
             <div class="tl-body">
-              <b>마지막 밤 저녁 &amp; 짐 정리</b>
-              <p>숙소 근처 편안한 저녁 식사 후 귀국일 짐 미리 챙겨두기</p>
+              <b>마지막 밤 식사 &amp; 짐 정리</b>
+              <p>숙소 근처 편안한 저녁 후 내일 귀국 짐 최종 정리 (리라 현금 남은 건 기념품·간식으로 소진!)</p>
             </div>
           </li>
         </ul>
@@ -879,41 +926,48 @@
 
       <!-- Day 5 -->
       <section class="day" data-i="4">
-        <h2 class="section-head">1/2 (토) <span>귀국 (SAW → VIE)</span></h2>
+        <h2 class="section-head">1/2 (토) <span>에레신 조식 · 귀국 (SAW → VIE)</span></h2>
         <ul class="tl">
           <li>
-            <time>09:30</time>
+            <time>08:00~09:30</time>
             <div class="tl-body">
-              <b>조식 &amp; 체크아웃 준비</b>
-              <p>여권, 충전기, 상비약, 기념품 빠진 것 없는지 최종 확인</p>
+              <b>에레신 호텔 조식 (€15/인 · 마지막 날 여유롭게!)</b>
+              <p>든든하게 먹고 여권·충전기·상비약·기념품 빠진 것 없는지 최종 확인</p>
             </div>
           </li>
           <li>
-            <time>10:45~11:15</time>
+            <time>10:30</time>
             <div class="tl-body">
-              <b>클룩 공항 픽업 출발 (숙소 → SAW)</b>
-              <p>국제선 <strong>VF19</strong> 출발 3.5~4시간 전 출발 권장 (토요일 교통 변수 대비)</p>
+              <b>호텔 체크아웃 &amp; 로비 대기</b>
+              <p>픽업 10분 전 로비(또는 기사님 안내 정차 지점)로 이동</p>
+            </div>
+          </li>
+          <li class="confirmed">
+            <time>10:45</time>
+            <div class="tl-body">
+              <b>클룩 공항 픽업 출발 (에레신 → SAW) <span class="inline-tag ok">확정</span></b>
+              <p>토요일 오전 도로 여유 확보 · 출발(15:15) 4시간 30분 전 출발</p>
             </div>
           </li>
           <li>
-            <time>12:15~13:00</time>
+            <time>11:45~12:15</time>
             <div class="tl-body">
               <b>SAW 공항 도착 · 출국 수속</b>
-              <p>SAW는 보안검색을 여러 번 거쳐 대기가 길 수 있어 최소 2~2.5시간 여유 확보</p>
+              <p>AJet 국제선 권장 도착(출발 3시간 전 12:15) · 수속 마감 <strong>14:15</strong> (60분 전) · 여유롭게 식사·커피</p>
             </div>
           </li>
-          <li>
+          <li class="confirmed">
             <time>15:15</time>
             <div class="tl-body">
-              <b>이스탄불(SAW) 출발 · AJet VF19</b>
-              <p>직항 2시간 30분 소요</p>
+              <b>이스탄불(SAW) 출발 · AJet VF19 <span class="inline-tag ok">확정</span></b>
+              <p>직항 2시간 30분 소요 · 기내 수하물 8kg 포함</p>
             </div>
           </li>
           <li class="rest">
             <time>15:45</time>
             <div class="tl-body">
               <b>빈(VIE) 도착</b>
-              <p>시차 −2시간 반영 · 안전한 귀국!</p>
+              <p>시차 −2시간 반영 · 무사 귀국!</p>
             </div>
           </li>
         </ul>
@@ -925,20 +979,20 @@
           <span class="badge info">12월 말 이스탄불</span>
         </div>
         <p style="margin:0;font-size:14px;color:var(--muted);">
-          평균 낮 <strong>10~12°C</strong> / 밤 <strong>5~7°C</strong> · 비가 잦고 보스포루스 해풍 때문에 체감 온도는 더 낮습니다.
-          따뜻한 방풍 외투·패딩, 목도리·장갑, 미끄럼 방지 워킹화를 꼭 챙기세요.
+          평균 낮 <strong>10~12°C</strong> / 밤 <strong>5~7°C</strong> · 겨울 비가 잦고 바람이 차갑습니다.
+          따뜻한 방풍 패딩, 목도리·장갑, 미끄럼 방지 방수 워킹화, 접이식 우산을 챙기세요.
         </p>
       </div>
     </div>
 
     <!-- TAB 2: 항공·픽업 -->
     <div class="page" id="p1">
-      <h2 class="section-head">항공편 <span>Booking.com · 성인 3인</span></h2>
+      <h2 class="section-head">항공편 <span>AJet · 성인 3인</span></h2>
 
       <div class="card">
         <div class="card-title">
           <span>왕복 항공권 정보</span>
-          <span class="badge warn">확정 대기 중</span>
+          <span class="badge ok">확정 완료</span>
         </div>
 
         <div class="flight-leg">
@@ -954,7 +1008,7 @@
             <div class="flight-mid">
               <small>직항 · 2시간 25분</small>
               <div class="flight-line"></div>
-              <small>이코노미</small>
+              <small>기내 8kg 포함</small>
             </div>
             <div class="airport end">
               <strong>18:25</strong>
@@ -976,7 +1030,7 @@
             <div class="flight-mid">
               <small>직항 · 2시간 30분</small>
               <div class="flight-line"></div>
-              <small>이코노미</small>
+              <small>기내 8kg 포함</small>
             </div>
             <div class="airport end">
               <strong>15:45</strong>
@@ -985,37 +1039,19 @@
           </div>
         </div>
 
-        <div class="table-wrap" style="margin-top:8px;">
-          <table>
-            <tr>
-              <td>결제 금액 (승객 3명)</td>
-              <td class="num"><strong>€1,189.92</strong> (약 ₩169.9만)</td>
-            </tr>
-            <tr>
-              <td>예약처 / 상태</td>
-              <td class="num">Booking.com · 항공사 확정 대기 중</td>
-            </tr>
-          </table>
-        </div>
-
         <p class="note">
-          ※ 개인 예약번호·이메일은 공유 보안을 위해 제외했습니다. 확정 메일은 예약자(가족 대표)가 별도로 저장해 주세요.
+          • <strong>온라인 체크인:</strong> 출발 24시간 전 오픈 / 90분 전 마감 (귀국편 <strong>1/1(금) 15:15</strong> 오픈)<br>
+          • <strong>국제선 수속 마감:</strong> 출발 60분 전 (귀국편 <strong>14:15</strong>), 게이트 마감 20분 전<br>
+          • ※ 개인 정보 보호를 위해 예약번호·이메일·결제 금액은 이 공유 페이지에 기재하지 않았습니다.
         </p>
       </div>
 
-      <div class="alert warn">
-        <strong>항공권 최종 체크 포인트</strong><br>
-        기존 Omio 동일 편(<strong>€804</strong>, 기내 8kg 포함) 대비 약 <strong>€386(₩55만)</strong> 차이가 있습니다.
-        Booking.com 상세 내역에서 <strong>위탁 수하물(20kg)·무료 취소(Flex)·좌석 지정 포함 여부</strong>를 꼭 확인하세요.
-        (AJet 국제선 <code>Basic</code>은 4kg 개인 소지품만 포함, 8kg 기내 수하물 별도)
-      </div>
-
-      <h2 class="section-head" style="margin-top:18px;">클룩 공항 픽업 <span>SAW ↔ 술탄아흐멧</span></h2>
+      <h2 class="section-head" style="margin-top:18px;">클룩 공항 픽업 <span>왕복 예매 완료</span></h2>
 
       <div class="card">
         <div class="card-title">
           <span>도착일(12/29) 픽업 타임라인</span>
-          <span class="badge ok">고정가 추천</span>
+          <span class="badge ok">왕복 완료</span>
         </div>
         <div class="table-wrap">
           <table>
@@ -1025,188 +1061,179 @@
             </tr>
             <tr>
               <td><strong>18:55 ~ 19:25</strong></td>
-              <td>입국심사·수하물 수취 후 도착 출구 (약 30~60분)</td>
+              <td>입국심사·수하물 수취 후 출구 이동 (약 30~60분)</td>
             </tr>
             <tr>
               <td><strong>19:10 ~ 19:25</strong></td>
-              <td>클룩 픽업 차량 탑승·출발 (60분 무료 대기 활용)</td>
+              <td>클룩 픽업 탑승·출발 (착륙 시간 기준)</td>
             </tr>
             <tr>
               <td><strong>20:30 ~ 21:00</strong></td>
-              <td><strong>숙소 도착 예상</strong> (빠르면 20:15 / 지연·정체 시 21:00~21:30)</td>
+              <td><strong>에레신 호텔 도착 예상</strong> (빠르면 20:15 / 정체 시 21:00~21:30)</td>
             </tr>
           </table>
-        </div>
-        <p class="note">
-          • <strong>귀국일(1/2 토) 권장 픽업:</strong> 오전 <strong>10:45 ~ 11:15</strong> 숙소 출발 (<code>VF19</code> 15:15 출발 3.5~4시간 전)<br>
-          • <strong>예약 시 입력할 편명:</strong> 도착 <strong>VF18</strong> / 출발 <strong>VF19</strong><br>
-          • <strong>필수 확인:</strong> 유라시아 터널·대교 <strong>통행료·공항 주차비 포함 여부</strong>, 실시간 항공편 추적, 무료 대기 60분, 3인+캐리어 3개면 <strong>미니밴(Vito 등)</strong> 추천
-        </p>
-      </div>
-
-      <div class="card">
-        <div class="card-title"><span>SAW 공항 이동 수단 요금 비교 (편도 · 차량 1대)</span></div>
-        <div class="table-wrap">
-          <table>
-            <thead>
-              <tr>
-                <th>서비스</th>
-                <th class="num">요금</th>
-                <th>비고</th>
-              </tr>
-            </thead>
-            <tbody>
-              <tr>
-                <td><strong>Klook 사설 픽업</strong></td>
-                <td class="num"><strong>US$53~</strong><br><small>(약 €49~50)</small></td>
-                <td>가장 저렴·사전 고정가</td>
-              </tr>
-              <tr>
-                <td>현지 사설 픽업</td>
-                <td class="num">€55~</td>
-                <td>왕복 동일, 짐 도움</td>
-              </tr>
-              <tr>
-                <td>오벨리스크 호텔 셔틀</td>
-                <td class="num">€60</td>
-                <td>호텔 직접 연락 편리</td>
-              </tr>
-              <tr>
-                <td>에레신 호텔 셔틀</td>
-                <td class="num">€75</td>
-                <td>아고다 정책 표기 €150</td>
-              </tr>
-              <tr>
-                <td>일반 노란 택시</td>
-                <td class="num">₺2,100~2,600</td>
-                <td>퇴근길 정체·통행료 별도</td>
-              </tr>
-            </tbody>
-          </table>
-        </div>
-        <p class="note">※ 2026년 10월부터 Cankurtaran 일부 호텔 골목은 일반 차량 진입이 제한되어 가장 가까운 지점 하차 후 짐 이동이 필요할 수 있습니다.</p>
-      </div>
-    </div>
-
-    <!-- TAB 3: 숙소·비용 -->
-    <div class="page" id="p2">
-      <h2 class="section-head">숙소 선택 <span>4박 · 성인 3인 · 확정안 클릭</span></h2>
-      <p class="note" style="margin:-6px 2px 12px;">
-        가족들이 확정할 숙소를 누르면 아래 <strong>총예산 표가 자동으로 재계산</strong>됩니다. (이 기기에 저장)
-      </p>
-
-      <button type="button" class="hotel-opt selected" data-hotel="obelisk2_trip">
-        <div class="hotel-opt-top">
-          <div class="hotel-opt-name">① 오벨리스크 호텔 &amp; 스위트 · 2객실 (트립닷컴)</div>
-          <div class="hotel-opt-price">
-            <strong>€835</strong>
-            <small>약 ₩119.2만 · ₩29.8만/박</small>
-          </div>
-        </div>
-        <p class="hotel-opt-desc">스탠다드 더블 20m² × 2 = <strong>총 40m² · 욕실 2개</strong> · 정식 침대 · 조식 불포함 (환불 불가 · 잔여 2객실)</p>
-        <div class="hotel-tags">
-          <span class="badge ok">가성비·편안함 1순위</span>
-          <span class="badge">엘리베이터 O</span>
-          <span class="badge">블루모스크 250m</span>
-        </div>
-      </button>
-
-      <button type="button" class="hotel-opt" data-hotel="obelisk2_agoda">
-        <div class="hotel-opt-top">
-          <div class="hotel-opt-name">② 오벨리스크 호텔 &amp; 스위트 · 2객실 (아고다)</div>
-          <div class="hotel-opt-price">
-            <strong>€862</strong>
-            <small>약 ₩123.1만 · ₩30.8만/박</small>
-          </div>
-        </div>
-        <p class="hotel-opt-desc">Double/Twin 20m² × 2 · 욕실 2개 · 조식 불포함 (12/27 전 무료취소 옵션 €957)</p>
-        <div class="hotel-tags">
-          <span class="badge info">무료취소 선택 가능</span>
-          <span class="badge">욕실 2개</span>
-        </div>
-      </button>
-
-      <button type="button" class="hotel-opt" data-hotel="obelisk1">
-        <div class="hotel-opt-top">
-          <div class="hotel-opt-name">③ 오벨리스크 호텔 &amp; 스위트 · 1객실 3인 (아고다)</div>
-          <div class="hotel-opt-price">
-            <strong>€886</strong>
-            <small>약 ₩126.5만 · ₩31.6만/박</small>
-          </div>
-        </div>
-        <p class="hotel-opt-desc">Deluxe 25m² (킹+엑스트라베드) · 욕실 1개 · <strong>조식 포함</strong> · 환불 불가</p>
-        <div class="hotel-tags">
-          <span class="badge ok">조식 포함</span>
-          <span class="badge">한 방 사용</span>
-        </div>
-      </button>
-
-      <button type="button" class="hotel-opt" data-hotel="eresin">
-        <div class="hotel-opt-top">
-          <div class="hotel-opt-name">④ 에레신 술탄아흐멧 뮤지엄 호텔 · 1객실 3인 (아고다)</div>
-          <div class="hotel-opt-price">
-            <strong>€632</strong>
-            <small>약 ₩90.2만 · ₩22.6만/박</small>
-          </div>
-        </div>
-        <p class="hotel-opt-desc">Deluxe Triple <strong>30m² · 싱글 3개 · 금연</strong> · 욕실 1개 · 조식 불포함 (환불 불가 · 잔여 1객실)</p>
-        <div class="hotel-tags">
-          <span class="badge ok">1박 25만 이내</span>
-          <span class="badge">5성 부티크</span>
-          <span class="badge">엘리베이터 O</span>
-        </div>
-      </button>
-
-      <button type="button" class="hotel-opt" data-hotel="meserret">
-        <div class="hotel-opt-top">
-          <div class="hotel-opt-name">⑤ 메세레트 팰리스 호텔 · 4인룸 (트립닷컴)</div>
-          <div class="hotel-opt-price">
-            <strong>€737</strong>
-            <small>약 ₩105.5만 · ₩26.4만/박</small>
-          </div>
-        </div>
-        <p class="hotel-opt-desc">테라스 4인룸 (킹+소파베드) · <strong>조식 포함</strong> · 시르케지 평지 · 트램/마르마라이 초근접</p>
-        <div class="hotel-tags">
-          <span class="badge warn">체크아웃 추가금 후기 주의</span>
-          <span class="badge">신규할인 시 ~₩92만</span>
-        </div>
-      </button>
-
-      <div class="alert warn">
-        <strong>결제 전 주의!</strong><br>
-        • 아고다에서 <strong>오벨리스크 조식 포함 2객실</strong>을 고르면 <strong>€1,389(약 ₩198.3만)</strong>로 비싸집니다. 조식 불포함 예약 후 현장 결제(약 €10/인/일)가 훨씬 유리합니다.<br>
-        • 결제 통화는 <strong>EUR</strong>로 설정하고 수수료 없는 트래블카드를 쓰면 유리합니다. (기준 환율: <code>1 EUR ≈ 1,428 KRW</code>)
-      </div>
-
-      <div class="card">
-        <div class="card-title"><span>옵션 조정</span></div>
-        <div class="toggle-row">
-          <label for="optBreakfast">
-            <span>현장 조식 추가 예상 포함 <small style="color:var(--muted);">(조식 불포함 숙소만 반영)</small></span>
-            <input type="checkbox" id="optBreakfast" checked>
-          </label>
-        </div>
-        <div class="toggle-row">
-          <label for="optRoundTrip">
-            <span>클룩 공항 픽업 <strong>왕복</strong> 기준 <small style="color:var(--muted);">(해제 시 편도 1회)</small></span>
-            <input type="checkbox" id="optRoundTrip" checked>
-          </label>
         </div>
       </div>
 
       <div class="card">
         <div class="card-title">
-          <span>3인 예상 총예산 (자동 계산)</span>
-          <span class="badge">1€ ≈ 1,428원</span>
+          <span>귀국일(1/2) 픽업 타임라인</span>
+          <span class="badge ok">10:45 확정</span>
         </div>
         <div class="table-wrap">
+          <table>
+            <tr>
+              <td><strong>10:30</strong></td>
+              <td>에레신 체크아웃 · 로비 대기</td>
+            </tr>
+            <tr>
+              <td><strong>10:45</strong></td>
+              <td><strong>클룩 픽업 출발</strong> (에레신 → SAW)</td>
+            </tr>
+            <tr>
+              <td><strong>11:45 ~ 12:15</strong></td>
+              <td>SAW 공항 도착 (평소 50~75분 / 정체 시 ~90분)</td>
+            </tr>
+            <tr>
+              <td><strong>14:15 / 15:15</strong></td>
+              <td>체크인 마감 / <strong>VF19</strong> 비엔나 출발</td>
+            </tr>
+          </table>
+        </div>
+        <p class="note">
+          • 2026년 10월부터 구시가지(Cankurtaran 등) 일부 골목은 일반 차량 진입이 제한되어 가장 가까운 정차 지점에서 승하차할 수 있습니다. 전날 기사님 안내 위치를 확인하세요.<br>
+          • ※ 참고: 클룩 왕복 일반 시세는 약 <strong>€100 내외</strong> (편도 약 US$53~)
+        </p>
+      </div>
+    </div>
+
+    <!-- TAB 3: 숙소·경비 -->
+    <div class="page" id="p2">
+      <h2 class="section-head">숙소 <span>확정 완료 · 4박</span></h2>
+
+      <div class="card">
+        <div class="card-title">
+          <span>에레신 술탄아흐메트 뮤지엄 호텔</span>
+          <span class="badge ok">예약 완료</span>
+        </div>
+        <p style="margin:0 0 8px;font-size:14px;color:var(--muted);">
+          <strong>기간:</strong> 2026.12.29(화) – 2027.1.2(토) · 4박 · 성인 3인<br>
+          <strong>객실:</strong> 금연 트리플 · 엘리베이터 O · 술탄아흐메트 도보권<br>
+          <strong>조식:</strong> 불포함 (현장 약 <strong>€15/인/일</strong>) → <strong>마지막 날 1/2(토)만 이용</strong>, 나머지 날은 근처 베이커리·카페!
+        </p>
+        <div class="btn-row" style="margin-top:8px;">
+          <a class="btn secondary" style="text-decoration:none;font-size:13px;" target="_blank" rel="noopener" href="https://maps.google.com/?q=Eresin+Hotels+Sultanahmet+Istanbul">구글 지도 열기 →</a>
+        </div>
+        <p class="note">
+          • 하맘(1/1) 답장이 늦으면 12/29 체크인 때 프론트에 쳄베를리타쉬(<code>+90 552 381 15 84</code>) 영업 여부 확인 전화를 부탁하세요.<br>
+          • ※ 개인 정보 보호를 위해 숙소 결제 금액·예약번호는 기재하지 않았습니다.
+        </p>
+      </div>
+
+      <h2 class="section-head" style="margin-top:18px;">명소 입장료 <span>전부 현장 구매</span></h2>
+
+      <div class="card">
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>명소 (일정)</th>
+                <th class="num">1인 공식가</th>
+                <th>비고</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><strong>톱카프 궁전</strong> (12/30)</td>
+                <td class="num">2,750 TL<br><small style="color:var(--muted);">≈ €50</small></td>
+                <td>화·1/1 휴관 · 현장 필수</td>
+              </tr>
+              <tr>
+                <td><strong>돌마바흐체</strong> (12/31)</td>
+                <td class="num">2,000 TL<br><small style="color:var(--muted);">≈ €36</small></td>
+                <td>월·1/1 휴관 · 무료 오디오(신분증)</td>
+              </tr>
+              <tr>
+                <td><strong>아야 소피아</strong> (1/1)</td>
+                <td class="num">€25</td>
+                <td>2층 갤러리 · 금요예배 피하기</td>
+              </tr>
+              <tr>
+                <td><strong>갈라타 탑</strong> (12/31·1/1)</td>
+                <td class="num">€30</td>
+                <td>연중무휴 · 18:15~19:00 교대</td>
+              </tr>
+              <tr>
+                <td><strong>예레바탄 사라이</strong> (선택)</td>
+                <td class="num">2,250 TL<br><small style="color:var(--muted);">≈ €41</small></td>
+                <td>2026.6 운영 이관 (구 Passo 주의)</td>
+              </tr>
+              <tr>
+                <td>블루모스크 · 시장</td>
+                <td class="num" style="color:var(--ok);font-weight:700;">무료</td>
+                <td>그랜드 바자르 12/30 방문</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <p class="note">
+          • <strong>뮤지엄 패스(€105) 구매 불필요:</strong> 돌마바흐체·아야 소피아·예레바탄 미적용 → 개별 현장 결제가 더 저렴!<br>
+          • 사설 대행사 온라인 티켓(돌마바흐체 €41.9 등)은 공식보다 비싸고 휴관일 오류도 있으니 피하세요.
+        </p>
+      </div>
+
+      <h2 class="section-head" style="margin-top:18px;">교통카드 &amp; 환전 <span>2026.12 기준</span></h2>
+
+      <div class="card">
+        <div class="card-title"><span>대중교통: 무기명 이스탄불카드 1장 공유</span></div>
+        <p style="margin:0;font-size:14px;color:var(--muted);">
+          • 빨간 무기명 <strong>İstanbulkart</strong>: 카드값 <strong>165 TL</strong> · 1회 <strong>46.20 TL</strong> (환승 할인 O)<br>
+          • <strong>3명이서 딱 1장만</strong> 사서 번갈아 찍으면 됩니다! (총 9회 이상 타면 컨택리스 카드 65 TL/회보다 이득)<br>
+          • 트램역 노란/파란 <strong>Biletmatik</strong> 기계에서 구매 후 <strong>750 TL 정도 충전</strong> (리라 지폐 준비 추천)
+        </p>
+      </div>
+
+      <div class="card">
+        <div class="card-title"><span>환전 &amp; 카드 결제 가이드</span><span class="badge">1€ ≈ 55 TL ≈ ₩1,431</span></div>
+        <p style="margin:0;font-size:14px;color:var(--muted);">
+          • <strong>메인 결제:</strong> 해외결제 카드 (트래블카드·Visa/Master) — 단말기 통화 선택 시 <strong>무조건 TRY 선택!</strong><br>
+          • <strong>리라(TRY) 현금:</strong> <strong>4,000~6,000 TL</strong> (약 ₩10~15.5만) — 교통카드·바자르 간식·팁·화장실용<br>
+          • <strong>유로(EUR) 비상금:</strong> <strong>€150~250</strong> — 아야 소피아·갈라타 탑·하맘·카드 오류 대비용 (남아도 손해 0!)<br>
+          • 리라는 공항 대신 <strong>시내 환전소</strong>에서 €50~100씩 나눠 바꾸세요.
+        </p>
+      </div>
+
+      <h2 class="section-head" style="margin-top:18px;">현지 예상 경비 <span>항공·숙소 제외 · 3인</span></h2>
+
+      <div class="card">
+        <div class="toggle-row">
+          <label for="optCistern">
+            <span>예레바탄 사라이(지하수조) 포함 <small style="color:var(--muted);">(3인 약 €123)</small></span>
+            <input type="checkbox" id="optCistern" checked>
+          </label>
+        </div>
+        <div class="toggle-row">
+          <span>하맘 이용 인원 <small style="color:var(--muted);">(기본 €72/인)</small></span>
+          <div class="seg" role="group" aria-label="하맘 인원">
+            <button type="button" data-hammam="0">0명</button>
+            <button type="button" data-hammam="2">2명</button>
+            <button type="button" data-hammam="3" class="on">3명</button>
+          </div>
+        </div>
+        <div class="toggle-row">
+          <span>에레신 조식 <small style="color:var(--muted);">(€15/인/일)</small></span>
+          <div class="seg" role="group" aria-label="조식 선택">
+            <button type="button" data-bfast="1" class="on">1/2만</button>
+            <button type="button" data-bfast="4">4일 전부</button>
+          </div>
+        </div>
+        <div class="table-wrap" style="margin-top:8px;">
           <table>
             <tbody id="budgetBody"></tbody>
           </table>
         </div>
         <p class="note">
-          ※ 식비·교통(이스탄불카드 165 TL + 회당 46.2 TL)·하맘·기념품·NYE 갈라 디너는 별도 현지 예산입니다.<br>
-          ※ 주요 입장료(3인 참고): 톱카프 2,750 TL + 돌마바흐체 2,000 TL + 예레바탄 2,250 TL + 아야 소피아 €25
+          ※ 실제 지출은 식사·쇼핑에 따라 달라지는 <strong>3인 현지 참고 추정치</strong>입니다. (개인 항공·숙소 결제액 미포함)
         </p>
       </div>
     </div>
@@ -1251,6 +1278,26 @@
       </div>
 
       <div class="card">
+        <div class="card-title"><span>하맘 · 식당 연락처 (비왓츠앱용)</span></div>
+        <div class="contact-row">
+          <span>쳄베를리타쉬 하맘</span>
+          <a href="tel:+905523811584">+90 552 381 15 84</a>
+        </div>
+        <div class="contact-row">
+          <span>자갈로을루 하맘</span>
+          <a href="tel:+902125222424">+90 212 522 24 24</a>
+        </div>
+        <div class="contact-row">
+          <span>데랄리예 본점 (12/30 13:00 예약)</span>
+          <a href="tel:+902125207778">+90 212 520 77 78</a>
+        </div>
+        <div class="contact-row">
+          <span>함디 에미뇌뉘 (선택)</span>
+          <a href="tel:+902125280390">+90 212 528 03 90</a>
+        </div>
+      </div>
+
+      <div class="card">
         <div class="card-title"><span>간단 튀르키예어 회화</span></div>
         <div class="phrase-grid">
           <div class="phrase-box"><b>Merhaba (메르하바)</b><span>안녕하세요</span></div>
@@ -1269,89 +1316,60 @@
   <nav aria-label="하단 메뉴">
     <button type="button" class="on" data-p="0"><span class="ico">📅</span><span>일정</span></button>
     <button type="button" data-p="1"><span class="ico">✈️</span><span>항공·픽업</span></button>
-    <button type="button" data-p="2"><span class="ico">🏨</span><span>숙소·비용</span></button>
+    <button type="button" data-p="2"><span class="ico">🏨</span><span>숙소·경비</span></button>
     <button type="button" data-p="3"><span class="ico">✅</span><span>준비물</span></button>
   </nav>
 
   <script>
     (function () {
-      var EUR_KRW = 1428;
-      var FLIGHT_EUR = 1189.92;
-      var KLOOK_ONEWAY_EUR = 49.5; // US$53 approx
-
-      var HOTELS = {
-        obelisk2_trip: {
-          label: '오벨리스크 2객실 (트립닷컴)',
-          eur: 835,
-          bfastIncluded: false,
-          bfastTotalEur: 120, // €10 × 3명 × 4박
-          note: '조식 별도(현장 약 €10/인/일 추정)'
-        },
-        obelisk2_agoda: {
-          label: '오벨리스크 2객실 (아고다)',
-          eur: 862,
-          bfastIncluded: false,
-          bfastTotalEur: 120,
-          note: '무료취소 €957 선택 가능'
-        },
-        obelisk1: {
-          label: '오벨리스크 1객실 3인 (아고다)',
-          eur: 886,
-          bfastIncluded: true,
-          bfastTotalEur: 0,
-          note: '조식 포함'
-        },
-        eresin: {
-          label: '에레신 1객실 3인 (아고다)',
-          eur: 632,
-          bfastIncluded: false,
-          bfastTotalEur: 180, // €15 × 3명 × 4박
-          note: '조식 별도(현장 €15/인/일)'
-        },
-        meserret: {
-          label: '메세레트 팰리스 4인룸 (트립닷컴)',
-          eur: 737,
-          bfastIncluded: true,
-          bfastTotalEur: 0,
-          note: '조식 포함 (체크아웃 추가금 조건 사전 확인)'
-        }
-      };
+      var EUR_KRW = 1431;
+      var TRY_EUR = 1 / 55;
 
       var CHECKLIST = [
         {
-          group: '예약 · 필수 서류',
+          group: '예약 · 확인 사항',
           items: [
-            { id: 'c_flight', text: '항공권(VF18/VF19) 최종 확정 & 수하물 확인', sub: 'Booking.com 확정 메일·기내 8kg/위탁 20kg 확인' },
-            { id: 'c_hotel', text: '숙소 예약 확정 및 영문 바우처 저장·출력', sub: '체크인 시 여권과 함께 제시' },
-            { id: 'c_klook', text: '클룩(Klook) 공항 픽업 예약·바우처 저장', sub: '편명 VF18(귀국 VF19) 입력, 통행료 포함 여부 확인' },
-            { id: 'c_passport', text: '여권 (만료일 6개월 이상 남아 있는지 확인)' },
-            { id: 'c_id', text: '신분증 (돌마바흐체 한국어 오디오 가이드 무료 대여용)' },
-            { id: 'c_ins', text: '해외여행자 보험 가입 증서 저장' },
-            { id: 'c_dining', text: '맛집·하맘 사전 예약 확인', sub: 'Deraliye · Hamdi 창가석 · 12/31 NYE 디너 · 하맘' }
+            { id: 'v2_flight', text: '항공권 확정 (VIE↔SAW · VF18/19 · 기내 8kg)', sub: '출발 24시간 전 온라인 체크인 (귀국편 1/1 15:15 오픈)' },
+            { id: 'v2_hotel', text: '에레신 술탄아흐메트 4박 결제 완료', sub: '영문 바우처 저장·출력 (여권과 함께 체크인)' },
+            { id: 'v2_klook', text: '클룩 공항 픽업 왕복 예매 완료', sub: '12/29 착륙 시간 기준 · 1/2 오전 10:45 픽업' },
+            { id: 'v2_deraliye', text: '데랄리예 본점 예약 완료 (12/30 13:00)', sub: '테라스 지점이 아닌 본점 위치 확인' },
+            { id: 'v2_hammam', text: '하맘(1/1 15:30) 영업·예약 여부 확인', sub: '왓츠앱 복구 후 문의 또는 12/29 호텔 프론트 확인 부탁' },
+            { id: 'v2_passport', text: '여권 (만료일 6개월 이상 확인)' },
+            { id: 'v2_id', text: '신분증 (돌마바흐체 한국어 오디오 가이드 무료 대여용)' },
+            { id: 'v2_ins', text: '해외여행자 보험 가입 증서 저장' }
           ]
         },
         {
           group: '결제 · 통신 · 교통',
           items: [
-            { id: 'c_card', text: '트래블카드(EUR/TRY 충전) + 예비 신용카드' },
-            { id: 'c_cash', text: '소액 유로/리라 현금 (팁·화장실·현장 결제용)' },
-            { id: 'c_esim', text: '이스탄불 eSIM / 유심 준비 (가족 연락용)' },
-            { id: 'c_power', text: '유럽형 2구 어댑터 & 보조배터리' },
-            { id: 'c_transit', text: '이스탄불카드 현지 구매 계획 (카드값 165 TL)' }
+            { id: 'v2_card', text: '트래블카드 + 예비 신용카드 (Visa/Master)', sub: '현지 단말기 통화 선택 시 무조건 TRY!' },
+            { id: 'v2_cash_eur', text: '유로 비상 현금 (€150~250)', sub: '입장료·하맘·시내 환전용 (남아도 손해 0)' },
+            { id: 'v2_cash_try', text: '리라 현금 (4,000~6,000 TL)', sub: '시내 환전소에서 €50~100씩 나눠 환전 추천' },
+            { id: 'v2_transit', text: '무기명 이스탄불카드 1장 구매 계획', sub: '카드값 165 TL + 750 TL 충전 (3인 공유)' },
+            { id: 'v2_esim', text: '이스탄불 eSIM / 유심 준비 (가족 연락용)' },
+            { id: 'v2_power', text: '유럽형 2구 어댑터 & 보조배터리' }
           ]
         },
         {
-          group: '겨울 의류 · 부모님 케어',
+          group: '겨울 의류 · 부모님 케어 · 하맘',
           items: [
-            { id: 'c_coat', text: '방풍 패딩·따뜻한 외투 (밤 5~7°C, 비·해풍 대비)' },
-            { id: 'c_warm', text: '목도리 · 장갑 · 모자 (보스포루스 유람선 필수)' },
-            { id: 'c_shoes', text: '편한 미끄럼 방지 방수 워킹화 (돌바닥 경사 대비)' },
-            { id: 'c_scarf', text: '여성용 스카프 · 긴 하의 (모스크 입장 필수)' },
-            { id: 'c_meds', text: '개인 상비약 (혈압약·감기약·소화제·진통제·파스)' },
-            { id: 'c_umb', text: '접이식 우산/우비 & 작은 보온병' }
+            { id: 'v2_coat', text: '방풍 패딩·따뜻한 외투 (밤 5~7°C, 비 대비)' },
+            { id: 'v2_warm', text: '목도리 · 장갑 · 모자' },
+            { id: 'v2_shoes', text: '편한 미끄럼 방지 방수 워킹화' },
+            { id: 'v2_scarf', text: '여성용 스카프 · 긴 하의 (모스크 입장 필수)' },
+            { id: 'v2_swim', text: '수영복 (하맘 이용 시 편하게 착용 가능, 선택)' },
+            { id: 'v2_meds', text: '개인 상비약 (혈압약·감기약·소화제·진통제·파스)' },
+            { id: 'v2_umb', text: '접이식 우산/우비 & 작은 보온병' }
           ]
         }
       ];
+
+      var DEFAULT_CHECKS = {
+        v2_flight: true,
+        v2_hotel: true,
+        v2_klook: true,
+        v2_deraliye: true
+      };
 
       function safeGet(key, fallback) {
         try {
@@ -1375,7 +1393,7 @@
       }
 
       function formatEUR(eur) {
-        return '€' + eur.toFixed(eur % 1 === 0 ? 0 : 2);
+        return '€' + Math.round(eur);
       }
 
       function showToast(msg) {
@@ -1388,7 +1406,6 @@
         }, 2200);
       }
 
-      // D-Day calculation
       function updateDDay() {
         var badge = document.getElementById('ddayBadge');
         var now = new Date();
@@ -1406,43 +1423,48 @@
         }
       }
 
-      // Budget renderer
       var state = {
-        hotel: safeGet('ist_hotel', 'obelisk2_trip'),
-        bfast: safeGet('ist_bfast', true),
-        roundTrip: safeGet('ist_roundtrip', true),
-        checks: safeGet('ist_checks', {})
+        cistern: safeGet('ist_v2_cistern', true),
+        hammamPax: safeGet('ist_v2_hammam', 3),
+        bfastDays: safeGet('ist_v2_bfast_days', 1),
+        checks: safeGet('ist_v2_checks', DEFAULT_CHECKS)
       };
-      if (!HOTELS[state.hotel]) state.hotel = 'obelisk2_trip';
 
       function renderBudget() {
-        var h = HOTELS[state.hotel];
-        var bfastEur = (!h.bfastIncluded && state.bfast) ? h.bfastTotalEur : 0;
-        var klookEur = state.roundTrip ? KLOOK_ONEWAY_EUR * 2 : KLOOK_ONEWAY_EUR;
-        var totalEur = FLIGHT_EUR + h.eur + bfastEur + klookEur;
+        var topkapi = 2750 * TRY_EUR * 3;
+        var dolma = 2000 * TRY_EUR * 3;
+        var hagia = 25 * 3;
+        var galata = 30 * 3;
+        var cistern = state.cistern ? 2250 * TRY_EUR * 3 : 0;
+        var ticketsEur = topkapi + dolma + hagia + galata + cistern;
 
-        document.querySelectorAll('.hotel-opt').forEach(function (btn) {
-          btn.classList.toggle('selected', btn.getAttribute('data-hotel') === state.hotel);
+        var hammamEur = state.hammamPax * 72;
+        var hotelBfastEur = state.bfastDays * 15 * 3;
+        var outsideBfastEur = (4 - state.bfastDays) * 18; // 외부 카페 3인 하루 약 €18 추정
+        var mealsEur = 420; // 점심·저녁·카페 약 4.5일
+        var transitMiscEur = 85; // 이스탄불카드 + 소액 팁·간식
+        var totalEur = ticketsEur + hammamEur + hotelBfastEur + outsideBfastEur + mealsEur + transitMiscEur;
+
+        document.getElementById('optCistern').checked = state.cistern;
+        document.querySelectorAll('[data-hammam]').forEach(function (b) {
+          b.classList.toggle('on', Number(b.getAttribute('data-hammam')) === state.hammamPax);
+        });
+        document.querySelectorAll('[data-bfast]').forEach(function (b) {
+          b.classList.toggle('on', Number(b.getAttribute('data-bfast')) === state.bfastDays);
         });
 
         var rows = [
-          '<tr><td>항공권 (3인 · Booking.com 기준)</td><td class="num">' + formatEUR(FLIGHT_EUR) + '<br><small style="color:var(--muted);">' + formatKRW(FLIGHT_EUR * EUR_KRW) + '</small></td></tr>',
-          '<tr><td>숙소 4박 · ' + h.label + '</td><td class="num">' + formatEUR(h.eur) + '<br><small style="color:var(--muted);">' + formatKRW(h.eur * EUR_KRW) + '</small></td></tr>'
+          '<tr><td>명소 입장료 (3인' + (state.cistern ? ', 예레바탄 포함' : ', 예레바탄 제외') + ')</td><td class="num">' + formatEUR(ticketsEur) + '<br><small style="color:var(--muted);">' + formatKRW(ticketsEur * EUR_KRW) + '</small></td></tr>',
+          '<tr><td>전통 하맘 (' + state.hammamPax + '명 · 기본 €72 기준)</td><td class="num">' + formatEUR(hammamEur) + '<br><small style="color:var(--muted);">' + formatKRW(hammamEur * EUR_KRW) + '</small></td></tr>',
+          '<tr><td>조식 (호텔 ' + state.bfastDays + '일 + 외부 ' + (4 - state.bfastDays) + '일 추정)</td><td class="num">약 ' + formatEUR(hotelBfastEur + outsideBfastEur) + '<br><small style="color:var(--muted);">' + formatKRW((hotelBfastEur + outsideBfastEur) * EUR_KRW) + '</small></td></tr>',
+          '<tr><td>점심·저녁·카페 (4.5일 3인 추정)</td><td class="num">약 ' + formatEUR(mealsEur) + '<br><small style="color:var(--muted);">' + formatKRW(mealsEur * EUR_KRW) + '</small></td></tr>',
+          '<tr><td>시내 교통·간식·팁</td><td class="num">약 ' + formatEUR(transitMiscEur) + '<br><small style="color:var(--muted);">' + formatKRW(transitMiscEur * EUR_KRW) + '</small></td></tr>',
+          '<tr class="total-row"><td>현지 예상 합계 (쇼핑 제외)</td><td class="num">약 ' + formatEUR(totalEur) + '<br><small style="font-size:12.5px;font-weight:700;color:var(--text);">' + formatKRW(totalEur * EUR_KRW) + '</small></td></tr>'
         ];
-
-        if (bfastEur > 0) {
-          rows.push('<tr><td>현장 조식 추정 (3인 × 4박)</td><td class="num">' + formatEUR(bfastEur) + '<br><small style="color:var(--muted);">' + formatKRW(bfastEur * EUR_KRW) + '</small></td></tr>');
-        } else if (h.bfastIncluded) {
-          rows.push('<tr><td>조식</td><td class="num" style="color:var(--ok);font-weight:700;">숙소 포함</td></tr>');
-        }
-
-        rows.push('<tr><td>클룩 공항 픽업 (' + (state.roundTrip ? '왕복 2회' : '편도 1회') + ' 추정)</td><td class="num">약 ' + formatEUR(klookEur) + '<br><small style="color:var(--muted);">' + formatKRW(klookEur * EUR_KRW) + '</small></td></tr>');
-        rows.push('<tr class="total-row"><td>합계 (항공+숙소+픽업)</td><td class="num">약 ' + formatEUR(totalEur) + '<br><small style="font-size:12.5px;font-weight:700;color:var(--text);">' + formatKRW(totalEur * EUR_KRW) + '</small></td></tr>');
 
         document.getElementById('budgetBody').innerHTML = rows.join('');
       }
 
-      // Checklist renderer
       function renderChecklist() {
         var root = document.getElementById('checklistRoot');
         var html = [];
@@ -1475,19 +1497,9 @@
         document.getElementById('progressFill').style.width = (total ? Math.round((done / total) * 100) : 0) + '%';
       }
 
-      // Wire controls
-      document.getElementById('optBreakfast').checked = state.bfast;
-      document.getElementById('optRoundTrip').checked = state.roundTrip;
-
-      document.getElementById('optBreakfast').addEventListener('change', function (e) {
-        state.bfast = e.target.checked;
-        safeSet('ist_bfast', state.bfast);
-        renderBudget();
-      });
-
-      document.getElementById('optRoundTrip').addEventListener('change', function (e) {
-        state.roundTrip = e.target.checked;
-        safeSet('ist_roundtrip', state.roundTrip);
+      document.getElementById('optCistern').addEventListener('change', function (e) {
+        state.cistern = e.target.checked;
+        safeSet('ist_v2_cistern', state.cistern);
         renderBudget();
       });
 
@@ -1495,27 +1507,29 @@
         var cb = e.target;
         if (cb && cb.hasAttribute('data-cid')) {
           state.checks[cb.getAttribute('data-cid')] = cb.checked;
-          safeSet('ist_checks', state.checks);
+          safeSet('ist_v2_checks', state.checks);
           updateProgress();
         }
       });
 
       document.getElementById('resetChecksBtn').addEventListener('click', function () {
         state.checks = {};
-        safeSet('ist_checks', state.checks);
+        safeSet('ist_v2_checks', state.checks);
         renderChecklist();
         showToast('체크리스트를 초기화했습니다.');
       });
 
       document.getElementById('copySummaryBtn').addEventListener('click', function () {
-        var h = HOTELS[state.hotel];
         var txt = [
-          '[이스탄불 가족여행 요약 · 2026.12.29(화)~2027.1.2(토), 3인]',
-          '✈️ 가는 편: 12/29 14:00 VIE → 18:25 SAW (AJet VF18)',
-          '🚐 클룩 픽업: 19:10~19:25 탑승 → 숙소 20:30~21:00 도착 예상',
-          '🏨 선택 숙소: ' + h.label + ' (' + formatEUR(h.eur) + ' / ' + formatKRW(h.eur * EUR_KRW) + ')',
-          '✈️ 오는 편: 1/2 15:15 SAW → 15:45 VIE (AJet VF19 · 픽업 10:45~11:15)',
-          '⚠ 1/1(금) 금요예배: 블루모스크·아야 소피아 12:30~14:30 입장 제한',
+          '[이스탄불 가족여행 확정 요약 · 2026.12.29(화)~2027.1.2(토), 3인]',
+          '✈️ 가는 편: 12/29 14:00 VIE → 18:25 SAW (AJet VF18 · 기내 8kg)',
+          '🚐 도착 픽업: 클룩 완료 → 에레신 20:30~21:00 도착 예상',
+          '🏨 숙소: 에레신 술탄아흐메트 뮤지엄 호텔 (4박 · 1/2 조식)',
+          '🍽 데랄리예 본점: 12/30(수) 13:00 예약 완료',
+          '📅 핵심: 12/30 톱카프+그랜드바자르 / 12/31 돌마바흐체→탁심→이스티클랄 / 1/1 아야소피아·블루모스크(오전)+케밥+하맘(확인중)',
+          '🚐 귀국 픽업: 1/2(토) 10:45 클룩 출발',
+          '✈️ 오는 편: 1/2 15:15 SAW → 15:45 VIE (AJet VF19 · 기내 8kg)',
+          '⚠ 유람선·연말 갈라 제외 / 명소 티켓 전부 현장 구매',
           '🆘 긴급번호: 112 / 영사콜센터 +82-2-3210-0404'
         ].join('\n');
 
@@ -1572,12 +1586,19 @@
           return;
         }
 
-        var hb = e.target.closest('.hotel-opt');
+        var hb = e.target.closest('[data-hammam]');
         if (hb) {
-          state.hotel = hb.getAttribute('data-hotel');
-          safeSet('ist_hotel', state.hotel);
+          state.hammamPax = Number(hb.getAttribute('data-hammam'));
+          safeSet('ist_v2_hammam', state.hammamPax);
           renderBudget();
-          showToast('숙소 선택이 예산표에 반영되었습니다.');
+          return;
+        }
+
+        var bb = e.target.closest('[data-bfast]');
+        if (bb) {
+          state.bfastDays = Number(bb.getAttribute('data-bfast'));
+          safeSet('ist_v2_bfast_days', state.bfastDays);
+          renderBudget();
         }
       });
 
