@@ -652,17 +652,19 @@
     }
     nav button {
       flex: 1;
+      min-width: 0;
       background: none;
-      padding: 12px 4px 11px;
+      padding: 11px 2px 10px;
       color: var(--muted);
-      font-size: 12.5px;
+      font-size: 11.5px;
       font-weight: 600;
+      white-space: nowrap;
       display: flex;
       flex-direction: column;
       align-items: center;
       gap: 2px;
     }
-    nav button .ico { font-size: 18px; line-height: 1.1; }
+    nav button .ico { font-size: 17px; line-height: 1.1; }
     nav button.on {
       color: var(--accent);
       font-weight: 800;
@@ -722,8 +724,8 @@
       .status-grid { grid-template-columns: 1fr; }
       .quick-item strong { font-size: 12.5px; }
       .tl time { width: 76px; font-size: 12.5px; }
-      nav button { font-size: 11px; padding: 11px 2px 10px; }
-      nav button .ico { font-size: 17px; }
+      nav button { font-size: 10px; padding: 10px 1px 9px; letter-spacing: -0.02em; }
+      nav button .ico { font-size: 16px; }
     }
   </style>
 </head>
@@ -851,9 +853,12 @@
           <li>
             <time>14:30~16:30</time>
             <div class="tl-body">
-              <b>그랜드 바자르 (실내 시장)</b>
-              <p>월~토 운영 (1/1 휴무·12/31 단축 대비 오늘 방문!) · 천장이 덮인 실내라 겨울에도 따뜻해요</p>
+              <b>그랜드 바자르 (실내 시장) &amp; 선택 코스</b>
+              <p>월~토 운영 (1/1 휴무·12/31 단축 대비 오늘 방문!) · 천장이 덮인 실내라 겨울에도 따뜻해요 · <strong>선택:</strong> 체력 여유 시 <strong>쉴레이마니예 모스크</strong>(전망·정원 명소, 언덕이라 <strong>택시로 올라가 내려오기 추천</strong>) 또는 에미뇌뉘 쪽 <strong>Beta Yeni Han</strong>(터키 커피 휴식)·<strong>Kurukahveci Mehmet Efendi</strong>(커피 가루 기념품)</p>
               <a class="map-link" target="_blank" rel="noopener" href="https://maps.google.com/?q=Grand+Bazaar+Istanbul">그랜드 바자르 지도 →</a>
+              <a class="map-link" target="_blank" rel="noopener" href="https://maps.google.com/?q=Suleymaniye+Mosque+Istanbul">쉴레이마니예 →</a>
+              <a class="map-link" target="_blank" rel="noopener" href="https://maps.google.com/?q=Kurukahveci+Mehmet+Efendi+Eminonu+Istanbul">메흐메트 에펜디 →</a>
+              <a class="map-link" target="_blank" rel="noopener" href="https://maps.google.com/?q=Beta+Yeni+Han+Istanbul">베타 예니 한 →</a>
             </div>
           </li>
           <li class="rest">
@@ -906,8 +911,9 @@
           <li>
             <time>13:30~15:30</time>
             <div class="tl-body">
-              <b>이스티클랄 내리막 산책 · 바클라바 · 갈라타 탑(선택)</b>
-              <p>구경하며 내려오기 · <strong>Karaköy Güllüoğlu</strong>(1949년 원조 피스타치오 바클라바+카이막) &amp; 갈라타 다리 앞 <strong>발륵 에크멕</strong>(고등어 샌드위치) · 체력 남으면 <strong>갈라타 탑(€30)</strong>, 힘들면 1/1 오후로</p>
+              <b>이스티클랄 내리막 산책 · mavi · 카라쾨이 · 갈라타 탑(선택)</b>
+              <p>구경하며 내려오기 (동선상 터키 데님 <strong>mavi</strong> <code>No:123-A</code>!) · 성수동 느낌 <strong>카라쾨이</strong> 골목 &amp; <strong>Karaköy Güllüoğlu</strong>(바클라바+카이막) · 갈라타 다리 앞 <strong>발륵 에크멕</strong> · 체력 남으면 <strong>갈라타 탑(€30)</strong>, 힘들면 1/1 오후로</p>
+              <a class="map-link" target="_blank" rel="noopener" href="https://maps.google.com/?q=Mavi+Istiklal+Caddesi+123+Istanbul">mavi 지도 →</a>
               <a class="map-link" target="_blank" rel="noopener" href="https://maps.google.com/?q=Karakoy+Gulluoglu+Istanbul">귈뤼오을루 지도 →</a>
               <a class="map-link" target="_blank" rel="noopener" href="https://maps.google.com/?q=Galata+Tower+Istanbul">갈라타 탑 지도 →</a>
             </div>
@@ -967,8 +973,9 @@
             <time>13:30~15:30</time>
             <div class="tl-body">
               <b>예레바탄 사라이(지하수조) 또는 갈라타 탑 (선택)</b>
-              <p>예레바탄 현장 <strong>2,250 TL</strong> (실내·평지 30~45분, 카드 OK) · 전날 갈라타 탑을 못 갔다면 이 시간에 이동 (※ 18:15~19:00 교대 휴식 주의)</p>
+              <p>예레바탄 현장 <strong>2,250 TL</strong> (실내·평지 30~45분, 카드 OK) · 현장 대기줄이 길 수 있어 사전 예매 원하면 <strong>2026.6 운영 이관된 공식 사이트</strong> 이용 (구 Passo 주의!) · 전날 갈라타 탑을 못 갔다면 이 시간에 이동 (※ 18:15~19:00 교대 휴식)</p>
               <a class="map-link" target="_blank" rel="noopener" href="https://maps.google.com/?q=Basilica+Cistern+Istanbul">예레바탄 지도 →</a>
+              <a class="map-link" target="_blank" rel="noopener" href="https://yerebatansarnici.gov.tr/">공식 사이트 →</a>
             </div>
           </li>
           <li class="confirmed">
@@ -1913,15 +1920,171 @@
         ※ <strong>연휴 안내:</strong> 12/31 저녁과 1/1 오전은 영업시간이 평소와 다를 수 있으니 방문 직전 구글맵 영업 여부를 가볍게 확인하세요. (<code>Hafız Mustafa 1864</code> 시르케지·<code>Karaköy Çorba Evi</code>는 24시간, <code>The Ottomans Kitchen</code>은 02:30까지!)
       </p>
     </div>
+
+    <!-- TAB 6: 기념품·쇼핑 -->
+    <div class="page" id="p5">
+      <h2 class="section-head">기념품 · 쇼핑 <span>동선 맞춤 · 기내 8kg 기준</span></h2>
+
+      <div class="alert warn">
+        <strong>⚠ AJet 기내 8kg 전용 · 액체 100ml 제한 주의!</strong><br>
+        위탁 수하물이 없어 <strong>액체·젤·크림류는 개당 100ml 이하</strong>(투명 지퍼백 총 1L)만 기내 반입 가능합니다.<br>
+        • <strong>기내 X (여행 중 소비):</strong> 카이막(냉장), 우유, 에페스 맥주<br>
+        • <strong>액체 선물 주의:</strong> 올리브 오일·대용량 장미수 → 위탁 없이 구매 시 보안검색에서 폐기되니 <strong>출국장 면세점 구매</strong> 또는 <strong>고체·과자류 위주</strong>로 담으세요!<br>
+        • <strong>파손 주의:</strong> 모자이크 등(유리)은 충격에 약하니 소형·기내 완충 포장 필수.
+      </div>
+
+      <div class="card">
+        <div class="card-title"><span>🧭 동선별 쇼핑 요약표</span><span class="badge info">한눈에 보기</span></div>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>일정</th>
+                <th>구역</th>
+                <th>추천 쇼핑템</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><strong>12/30(수)</strong><br>오후</td>
+                <td>그랜드 바자르 ·<br>에미뇌뉘</td>
+                <td>나자르 본주, 모자이크 등(주의), 터키 커피(<code>Mehmet Efendi</code>)</td>
+              </tr>
+              <tr>
+                <td><strong>12/31(목)</strong><br>오후</td>
+                <td>이스티클랄 ·<br>카라쾨이</td>
+                <td><strong>mavi</strong> 데님 (<code>İstiklal Cd. No:123-A</code>), 바클라바 선물 상자</td>
+              </tr>
+              <tr>
+                <td><strong>1/1(금)</strong><br>오후</td>
+                <td>에미뇌뉘 ·<br>스파이스 바자르</td>
+                <td>로쿰 (<code>Hacı Bekir</code> · <code>Hacı Şerif</code>), 터키 커피 가루 (영업 확인)</td>
+              </tr>
+              <tr>
+                <td><strong>매일 저녁</strong></td>
+                <td>동네 마트<br>(Migros · ŞOK · A101)</td>
+                <td>초콜릿·비스킷(기내 OK) · 카이막·우유·맥주(숙소 간식)</td>
+              </tr>
+              <tr>
+                <td><strong>1/2(토)</strong><br>출국장</td>
+                <td>SAW 공항<br>면세점</td>
+                <td>올리브 오일, 장미수(액체류는 보안검색 통과 후 구매!)</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="card-title"><span>☕ 커피 · 로쿰 · 시장 기념품</span><span class="badge ok">기내 OK 중심</span></div>
+        <ul class="meal-list">
+          <li>
+            <div class="meal-head"><b>Kurukahveci Mehmet Efendi</b><span class="badge ok">기내 OK</span></div>
+            <div class="meal-meta">에미뇌뉘 스파이스 바자르 바로 옆 · 현지인 줄 서는 원조 커피</div>
+            <p class="meal-desc">터키식 극세사 원두 가루(개별 100g 팩·캔). 고체 분말이라 기내 8kg 반입 부담이 적고 가벼운 선물용으로 최고! (<strong>Beta Yeni Han 바로 옆옆집</strong>)</p>
+            <a class="map-link" target="_blank" rel="noopener" href="https://maps.google.com/?q=Kurukahveci+Mehmet+Efendi+Eminonu+Istanbul">메흐메트 에펜디 지도 →</a>
+          </li>
+          <li>
+            <div class="meal-head"><b>Beta Yeni Han (휴식 · 카페)</b><span class="badge info">동선 휴식</span></div>
+            <div class="meal-meta">에미뇌뉘 · 실내 좌석 보유 · 12/30 또는 1/1 커피 타임</div>
+            <p class="meal-desc">옛 대상숙(한)을 개조한 카페. 터키 커피·아이스 아메리카노·베리 히비스커스/망고 주스로 잠시 쉬어가기 좋아요.</p>
+            <a class="map-link" target="_blank" rel="noopener" href="https://maps.google.com/?q=Beta+Yeni+Han+Istanbul">베타 예니 한 지도 →</a>
+          </li>
+          <li>
+            <div class="meal-head"><b>Ali Muhiddin Hacı Bekir · Hacı Şerif Eminönü</b><span class="badge ok">기내 OK</span></div>
+            <div class="meal-meta">1777년 원조 로쿰 · 에미뇌뉘 · 스파이스 바자르 인근</div>
+            <p class="meal-desc">피스타치오·석류·장미맛 로쿰 선물 상자. 바자르 노점 벌크보다 정품 박스 포장이 위생적·보관 편리!</p>
+            <a class="map-link" target="_blank" rel="noopener" href="https://maps.google.com/?q=Ali+Muhiddin+Haci+Bekir+Eminonu+Istanbul">Hacı Bekir 지도 →</a>
+            <a class="map-link" target="_blank" rel="noopener" href="https://maps.google.com/?q=Haci+Serif+Eminonu+Istanbul">Hacı Şerif 지도 →</a>
+          </li>
+          <li>
+            <div class="meal-head"><b>나자르 본주 (악마의 눈 / Evil Eye)</b><span class="badge ok">기내 OK</span></div>
+            <div class="meal-meta">그랜드 바자르 (12/30) · 유리 부적 · 키링 · 팔찌</div>
+            <p class="meal-desc">불운을 막아주는 튀르키예 대표 부적. 가볍고 가격 부담 적어 지인 소량 선물로 딱! 바자르 내 여러 가게 가격 비교 추천.</p>
+            <a class="map-link" target="_blank" rel="noopener" href="https://maps.google.com/?q=Grand+Bazaar+Istanbul">그랜드 바자르 지도 →</a>
+          </li>
+          <li>
+            <div class="meal-head"><b>모자이크 조명 (등)</b><span class="badge warn">파손·부피 주의</span></div>
+            <div class="meal-meta">그랜드 바자르 (12/30) · 사진 명소 겸 인테리어</div>
+            <p class="meal-desc">화려하지만 유리 공예라 무게·파손 위험이 커요. 기내 8kg 전용이면 사진만 찍거나 작은 티라이트 홀더 정도를 에어캡 이중 포장해서 구매하세요.</p>
+          </li>
+        </ul>
+      </div>
+
+      <div class="card">
+        <div class="card-title"><span>🛒 마트 쇼핑 (Migros · ŞOK · A101)</span><span class="badge ok">가성비 갑</span></div>
+        <div class="chip-row" style="margin-bottom:10px;">
+          <span class="chip">Damak 바클라바</span>
+          <span class="chip">Ülker Saklıköy</span>
+          <span class="chip">ETI gong</span>
+          <span class="chip">Sütaş 카이막·우유</span>
+          <span class="chip">Efes Malt</span>
+        </div>
+        <ul class="meal-list">
+          <li>
+            <div class="meal-head"><b>Nestle Damak 피스타치오 초콜릿</b><span class="badge ok">기내 선물 강추</span></div>
+            <div class="meal-meta">마트 상시 판매 · 특히 <strong>다막 바클라바 화이트 초콜릿</strong></div>
+            <p class="meal-desc">한국인 만족도 1순위! 바클라바 식감과 고소한 피스타치오 조합이라 선물 실패 확률 제로.</p>
+          </li>
+          <li>
+            <div class="meal-head"><b>Ülker 과자 · ETI gong 라이스케이크</b><span class="badge ok">기내 OK</span></div>
+            <div class="meal-meta">마트 과자 코너 · 부피 가벼운 봉지·상자</div>
+            <p class="meal-desc"><strong>Ülker</strong> <code>Saklıköy</code> 초코비스킷·피스타치오 초콜릿, <strong>ETI gong</strong> 바삭한 라이스케이크는 여행 간식 겸 가성비 선물로 좋아요.</p>
+          </li>
+          <li>
+            <div class="meal-head"><b>마트 카이막 (Sütaş · Eker · Kaanlar Kaymak)</b><span class="badge warn">여행 중 간식</span></div>
+            <div class="meal-meta">냉장 코너 · 귀국 불가 (유제품·액체 규정)</div>
+            <p class="meal-desc">호텔 근처 빵(에크멕·시미트)+꿀과 함께 숙소 조식·야식으로 즐기기 최고! 1/1 신정 아침 대비 12/31 저녁에 미리 사두면 딱 맞아요.</p>
+          </li>
+          <li>
+            <div class="meal-head"><b>Sütaş 우유 · Efes Malt 맥주</b><span class="badge warn">여행 중 간식</span></div>
+            <div class="meal-meta">딸기(<code>Çilekli</code>)·초코(<code>Çikolatalı</code>) 우유 · 몰트 100% 맥주</div>
+            <p class="meal-desc">기내 액체 반입 불가라 숙소 휴식 타임에 현지 맛으로 즐기기! <strong>에페스 몰트(<code>EFES MALT</code>)</strong>는 100% 몰트 라거.</p>
+          </li>
+          <li>
+            <div class="meal-head"><b>Komili 올리브 오일</b><span class="badge warn">액체 주의</span></div>
+            <p class="meal-desc">유명 튀르키예 올리브 오일 브랜드. 병·캔은 기내 100ml 제한에 걸리므로 위탁 수하물이 없다면 <strong>공항 면세점</strong>에서 확인하거나 이번엔 패스하세요.</p>
+          </li>
+        </ul>
+      </div>
+
+      <div class="card">
+        <div class="card-title"><span>🧴 뷰티 · 패션</span><span class="badge info">동선 · 가격 체크</span></div>
+        <ul class="meal-list">
+          <li>
+            <div class="meal-head"><b>Gülsha · Rosense 장미수 (토너/미스트)</b><span class="badge warn">액체 · 옛 가격 주의</span></div>
+            <div class="meal-meta">약국 · 화장품점(Gratis/Watsons) · 공항 면세점</div>
+            <p class="meal-desc">튀르키예 대표 장미수 스킨 겸 토너. <strong>100ml 이하 기내용 스프레이</strong>만 기내 반입 가능(큰 병은 면세점 이용).<br>
+            <span style="color:var(--warn);font-weight:700;">※ 온라인 캡처의 15~23 TL은 과거 물가입니다.</span> 2026년 현재 가격은 훨씬 비싸므로 현장에서 실제 가격을 확인하고 구매하세요.</p>
+          </li>
+          <li>
+            <div class="meal-head"><b>mavi (튀르키예 대표 데님 브랜드)</b><span class="badge ok">12/31 동선!</span></div>
+            <div class="meal-meta"><code>İstiklal Cd. No:123-A</code> · 12/31 내리막 산책 중 바로 지나감</div>
+            <p class="meal-desc">청바지·베이직 의류로 유명한 현지 브랜드. 유럽 대비 합리적인 가격대라 구경삼아 들르기 좋아요! (일정 금액 이상 시 여권 지참해 택스리펀 문의)</p>
+            <a class="map-link" target="_blank" rel="noopener" href="https://maps.google.com/?q=Mavi+Istiklal+Caddesi+123+Istanbul">mavi 이스티클랄 지도 →</a>
+          </li>
+        </ul>
+      </div>
+
+      <div class="card">
+        <div class="card-title"><span>💡 구매 · 포장 · 결제 팁</span></div>
+        <p style="margin:0;font-size:13px;color:var(--muted);line-height:1.65;">
+          • <strong>카드 결제 통화:</strong> 기념품점·마트 모두 단말기에서 꼭 <strong>TRY(리라)</strong> 선택! (EUR 선택 시 수수료 손해)<br>
+          • <strong>그랜드 바자르 흥정:</strong> 정찰제가 아닌 곳은 첫 부름값에서 15~30% 여유 있게 비교·흥정 (정중하게 웃으며 비교 후 구매).<br>
+          • <strong>무게 관리:</strong> AJet VF19 귀국편 <strong>기내 8kg</strong> 안에 옷+기념품이 다 들어가야 하므로 과자·로쿰·커피 가루 등 가벼운 고체류 위주로!
+        </p>
+      </div>
+    </div>
   </main>
 
   <div class="toast" id="toast" role="status" aria-live="polite"></div>
 
   <nav aria-label="하단 메뉴">
     <button type="button" class="on" data-p="0"><span class="ico">📅</span><span>일정</span></button>
-    <button type="button" data-p="1"><span class="ico">✈️</span><span>항공·픽업</span></button>
+    <button type="button" data-p="1"><span class="ico">✈️</span><span>항공</span></button>
     <button type="button" data-p="2"><span class="ico">🏨</span><span>숙소·경비</span></button>
     <button type="button" data-p="4"><span class="ico">🍽</span><span>맛집</span></button>
+    <button type="button" data-p="5"><span class="ico">🛍</span><span>기념품</span></button>
     <button type="button" data-p="3"><span class="ico">✅</span><span>준비물</span></button>
   </nav>
 
